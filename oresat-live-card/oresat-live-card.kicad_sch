@@ -3453,6 +3453,17 @@
 		)
 		(uuid "7eee5a36-f759-4643-8e26-6f2c6a335d30")
 	)
+	(text "Camera is a \nSpinel UC130MPA_ND"
+		(exclude_from_sim no)
+		(at 293.624 161.544 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(href "https://www.spinelelectronics.com/product/uc130mpa/")
+		)
+		(uuid "aa7e7cea-68de-48d7-be32-5dd652eb47bf")
+	)
 	(text "COTS Cable Assemblies\n"
 		(exclude_from_sim no)
 		(at 353.822 161.544 0)
@@ -3485,7 +3496,7 @@
 	)
 	(text "Cable to camera: Cut \nJST A06SE06SR30K102A\nin half and solder \ndirectly to Camera \nboard"
 		(exclude_from_sim no)
-		(at 294.64 167.132 0)
+		(at 294.386 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
